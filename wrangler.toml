@@ -1,0 +1,15 @@
+name = "captainweb-genesis"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+[[d1_databases]]
+binding = "DB"
+database_name = "cgw"
+database_id = "PASTE_D1_ID_HERE"
+[vars]
+SITE = "https://YOURDOMAIN.com"
+TAWK_PROPERTY = ""
+TAWK_WIDGET = ""
+# Optional image uploads: create a bucket (wrangler r2 bucket create cgw-img), then uncomment:
+# [[r2_buckets]]
+# binding = "R2"
+# bucket_name = "cgw-img"
